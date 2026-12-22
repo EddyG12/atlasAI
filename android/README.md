@@ -17,3 +17,6 @@ Este directorio está reservado para el cliente Android nativo de ATLAS AI.
 
 ## Estado
 Solo documentación inicial. Todavía no existe código Android ni APK compilada en este repositorio.
+
+
+La aplicación Android inicial incluye interfaz ATLAS, entrada por texto, reconocimiento de voz del sistema, lectura de respuestas y notas locales. El APK se genera mediante GitHub Actions.
